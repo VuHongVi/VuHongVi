@@ -1,49 +1,54 @@
 # Hi, I'm Vu Hong Vi
 
-**Data Analyst | E-commerce Analytics | Analytics & Data Pipelines**
+**Data Analyst | Game & App Analytics | E-commerce Analytics**
 
-I turn e-commerce and advertising data into reliable datasets, clear business metrics, and decision-ready dashboards. My work sits between business analysis and data engineering: understanding the question, building the data flow, validating the numbers, and presenting the result.
+I turn product, player and sales data into decisions: define the metric, build a reproducible pipeline,
+test whether the effect is real, and hand over a Power BI report a manager can act on. Every project below
+regenerates its README numbers from code and reconciles the dashboard against them.
 
 - Based in Hanoi, Vietnam
-- Focused on revenue, profitability, advertising performance, and data quality
-- Open to Data Analyst internship and entry-level opportunities
+- Focus: retention, A/B testing, market sizing, revenue and advertising performance, data quality
+- Open to Data Analyst internship and entry-level roles, especially in game and app companies
 
-## Featured project
+## Game & app analytics
+
+| Project | Question | What I found | Stack |
+| --- | --- | --- | --- |
+| [**Flood-It mobile game analytics**](https://github.com/VuHongVi/flood-it-game-analytics) | Why do new players leave, and what should the team test first? | Only 21.5% of new players return on day 1; a single difficulty wall (level 27) stops 45.7% of players who reach it; IAP is negligible (payer rate 0.18%), so retention is the lever | BigQuery (GA4 export), Python, churn model, Power BI (10 pages) |
+| [**Cookie Cats A/B test**](https://github.com/VuHongVi/cookie-cats-ab-test) | Should the first gate sit at level 30 or 40? | Keep it at 30: gate 40 lowers day-7 retention by 0.82 pp (Holm p = 0.003), about 820 fewer day-7 players per 100k installs; flagged a sample-ratio mismatch before sign-off | Python (z-test, bootstrap, Bayesian, power), Power BI (4 pages) |
+| [**Google Play market analysis**](https://github.com/VuHongVi/google-play-market-analysis) | Where should a small studio build its next title? | Racing, Role Playing and Strategy combine high hit rates with open markets; found that 45% of games are filed under FAMILY, not GAME | Python, review sentiment, Power BI (5 pages) |
+
+## E-commerce analytics
 
 ### [E-commerce Analytics Pipeline](https://github.com/VuHongVi/ecommerce-analytics-pipeline)
 
-An end-to-end analytics project that integrates Pancake POS order data and Meta Ads data for business performance analysis.
-
 `Pancake POS + Meta Ads -> Python / n8n -> SQL Server (RAW -> STAGING -> MART) -> Power BI`
 
-The project demonstrates:
+API extraction with incremental loading, SQL modelling to analytics-ready marts, revenue / cost / margin /
+advertising KPIs, automated data-quality gates, and secure handling of tokens and customer data.
 
-- API extraction and incremental data loading
-- SQL data modeling from raw data to analytics-ready marts
-- Revenue, cost, profit, margin, and advertising KPI definitions
-- Automated data-quality checks and testable transformation logic
-- Secure handling of tokens, customer data, and internal business data
-- Power BI reporting designed for business decision-making
+Also: [E-commerce performance dashboard](https://github.com/VuHongVi/ecommerce-performance-dashboard) (Power BI, DAX,
+dimensional model) and [dbt retail analytics](https://github.com/VuHongVi/dbt-retail-analytics) (dbt + Snowflake, learning project).
 
 ## Technical skills
 
 | Area | Tools and skills |
 | --- | --- |
-| Data analysis | SQL, Python, Pandas, Excel |
-| Business intelligence | Power BI, DAX, data visualization |
-| Databases | SQL Server, dimensional modeling, RAW / STAGING / MART |
-| Data pipelines | REST APIs, n8n, incremental loading, data validation |
-| Development | Git, GitHub, VS Code, testing, documentation |
+| Data analysis | SQL, Python (pandas, SciPy, statsmodels, scikit-learn), Excel |
+| Experimentation | A/B test design, power and sample size, bootstrap, Bayesian checks, SRM checks |
+| Product analytics | Cohort retention, funnels, churn modelling, LTV, market sizing |
+| Business intelligence | Power BI, DAX, PBIP / TMDL, data visualization |
+| Data platforms | BigQuery, SQL Server, Snowflake, dbt, n8n, REST APIs |
+| Engineering practice | Git, GitHub Actions CI, unit tests, reproducible pipelines, documentation |
 
 ## How I approach data
 
 1. Start with a clear business question and metric definition.
-2. Build a traceable and reproducible data flow.
-3. Validate data quality before interpreting results.
-4. Communicate insights in language decision-makers can use.
+2. Check the data before trusting it (duplicates, sampling, sample-ratio mismatch).
+3. Build a traceable, reproducible data flow, so every number can be regenerated.
+4. Size the result in units a team plans with, and say what the data cannot tell us.
+5. Communicate insights in language decision-makers can use.
 
 ## Connect with me
-
-<!-- Replace the two placeholders below before publishing. -->
 
 [Phone: (+84) 327 215 983](tel:+84327215983) | [Email](mailto:vuhongvi2211@gmail.com)
