@@ -10,6 +10,25 @@ regenerates its README numbers from code and reconciles the dashboard against th
 - Focus: retention, A/B testing, market sizing, revenue and advertising performance, data quality
 - Open to Data Analyst internship and entry-level roles, especially in game and app companies
 
+## Featured: [GA4 e-commerce analytics](https://github.com/VuHongVi/ga4-ecommerce-analytics)
+
+Google Merchandise Store GA4 export on BigQuery (4.3 M events, 360k sessions, 5,357 orders), taken from raw events to
+ranked decisions across **five analysis levels** and **five roles**, with the analyst bringing every role's output
+into one 10-page Power BI report.
+
+| Role | What I built |
+| --- | --- |
+| BA | Stakeholder questions per analysis level, KPI definitions, scope (no ROAS without cost data) |
+| DE | BigQuery ELT (staging -> intermediate -> marts), dry-run cost guard, 15 data tests (revenue matches an independent re-derivation to the cent) |
+| DA | Funnel, channels, holiday-season KPI tree, cohorts - with confidence intervals and significance tests |
+| DS | 14-day purchase propensity model (time-based validation, model card), Holt-Winters forecast with backtest, Markov-chain attribution, RFM + k-means, market-basket rules |
+| BE | FastAPI service that scores users with the trained model, with input validation and tests |
+
+Key findings: the holiday peak lifted revenue per day by 103%, and 53% of that lift came from conversion rather than
+traffic. Three tracking flaws were caught and handled: self-referral took 32% of revenue, 26% of sessions had no
+source, and revenue stopped being recorded on 2021-01-26. Contacting the top 20% of propensity scores reaches 89% of
+next-fortnight buyers (a hand-written rule reaches 77%).
+
 ## Game & app analytics
 
 | Project | Question | What I found | Stack |
@@ -36,10 +55,10 @@ dimensional model) and [dbt retail analytics](https://github.com/VuHongVi/dbt-re
 | --- | --- |
 | Data analysis | SQL, Python (pandas, SciPy, statsmodels, scikit-learn), Excel |
 | Experimentation | A/B test design, power and sample size, bootstrap, Bayesian checks, SRM checks |
-| Product analytics | Cohort retention, funnels, churn modelling, LTV, market sizing |
+| Product analytics | Cohort retention, funnels, churn and purchase-propensity modelling, forecasting, multi-touch attribution (Markov chain), RFM and clustering, market basket, market sizing |
 | Business intelligence | Power BI, DAX, PBIP / TMDL, data visualization |
 | Data platforms | BigQuery, SQL Server, Snowflake, dbt, n8n, REST APIs |
-| Engineering practice | Git, GitHub Actions CI, unit tests, reproducible pipelines, documentation |
+| Engineering practice | Git, GitHub Actions CI, unit tests, reproducible pipelines, FastAPI model serving, documentation |
 
 ## How I approach data
 
