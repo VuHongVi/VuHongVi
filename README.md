@@ -19,7 +19,7 @@ GitHub Actions rebuilds both, from the raw public file to the final tables, on e
 
 | Project | Question | Result | Stack |
 | --- | --- | --- | --- |
-| [**GA4 e-commerce analytics**](https://github.com/VuHongVi/ga4-ecommerce-analytics) | Why did the holiday season sell more, and who buys next? | Revenue per day rose 103%, and 53% of that lift came from conversion, not traffic. Contacting the 20% of users that the model picks reaches 89% of the buyers of the next two weeks. | BigQuery, Python, FastAPI, Power BI (10 pages) |
+| [**GA4 e-commerce analytics**](https://github.com/VuHongVi/ga4-ecommerce-analytics) | Why did the holiday season sell more, and who buys next? | Revenue per day rose 103%: 53% of that lift came from conversion and 44% from traffic. Contacting the 20% of active users that the model picks reaches 89% of the buyers of the next two weeks. | BigQuery, Python, FastAPI, Power BI (10 pages) |
 | [**E-commerce analytics pipeline**](https://github.com/VuHongVi/ecommerce-analytics-pipeline) | Which ads and products still earn money after all costs? | One model joins orders, Meta Ads, product cost and shipping. 26 quality checks have to pass before Power BI gets the numbers. | Python, n8n, SQL Server, Power BI |
 | [**E-commerce performance dashboard**](https://github.com/VuHongVi/ecommerce-performance-dashboard) | How well does a marketplace sell, deliver and keep its customers? | 96,211 orders delivered, 6.8% of them late. Only 3.2% come from returning customers. | Power BI (6 pages), DAX, Power Query, Python |
 
