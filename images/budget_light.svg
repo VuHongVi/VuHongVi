@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 406 340" width="406" height="340" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>Where should the next ad dollar go?</title>
+<desc>+$46,300 more net sales a week from the same ad budget. 95% interval: $10,000 to $95,800. Net sales from the next ad dollar, regression and corrected: Search $6.44 and $2.16, Shopping $3.91 and $2.49, Meta $3.27 and $2.08.</desc>
+<style>@media (prefers-reduced-motion: reduce) { .pulse { display: none } }</style>
+<rect x="0.5" y="0.5" width="405" height="339" rx="12" fill="#F3F6F9" stroke="#DAE1E9" stroke-width="1"/>
+<path d="M193.1 183V270" stroke="#C4572E" stroke-width="1.300" stroke-dasharray="3 3"/>
+<path d="M180.1 198H343.0" stroke="#8593A8" stroke-width="2"/>
+<path d="M192.6 226H246.6" stroke="#8593A8" stroke-width="2"/>
+<path d="M177.1 254H222.4" stroke="#8593A8" stroke-width="2"/>
+<path d="M12 3a9 9 0 1 0 9 9 M12 7.5a4.500 4.500 0 1 0 4.500 4.500 M12 12 20 4 M16.500 4H20v3.500" transform="translate(18 15) scale(0.7917)" fill="none" stroke="#0B7567" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="45" y="29.5" font-size="13.5" font-weight="600" fill="#0B7567">Marketing budget</text>
+<text x="18" y="60" font-size="18" font-weight="600" fill="#16213A">Where should the next ad dollar go?</text>
+<text x="17" y="108" font-size="36" font-weight="600" fill="#16213A">+$46,300</text>
+<text x="185.44" y="92" font-size="13.5" fill="#526079">more net sales a week</text>
+<text x="185.44" y="109" font-size="13.5" fill="#526079">from the same ad budget</text>
+<text x="18" y="131" font-size="13" fill="#526079">95% interval: $10,000 to $95,800</text>
+<path d="M18 146.5H388" stroke="#DAE1E9"/>
+<rect x="18" y="301" width="35" height="23" rx="6" fill="#FFFFFF" stroke="#CBD5E0" stroke-width="1"/>
+<text x="35.5" y="317" font-size="12.5" text-anchor="middle" fill="#526079">dbt</text>
+<rect x="59" y="301" width="61.75" height="23" rx="6" fill="#FFFFFF" stroke="#CBD5E0" stroke-width="1"/>
+<text x="89.875" y="317" font-size="12.5" text-anchor="middle" fill="#526079">DuckDB</text>
+<rect x="126.75" y="301" width="54.875" height="23" rx="6" fill="#FFFFFF" stroke="#CBD5E0" stroke-width="1"/>
+<text x="154.188" y="317" font-size="12.5" text-anchor="middle" fill="#526079">Python</text>
+<rect x="187.625" y="301" width="66.6875" height="23" rx="6" fill="#FFFFFF" stroke="#CBD5E0" stroke-width="1"/>
+<text x="220.969" y="317" font-size="12.5" text-anchor="middle" fill="#526079">Power BI</text>
+<text x="375" y="317" font-size="13.5" font-weight="600" text-anchor="end" fill="#0B7567">Open</text>
+<path d="M380 312.500h7 M383.5 308.500l4 4-4 4" fill="none" stroke="#0B7567" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="18" y="170" font-size="13" font-weight="600" fill="#16213A">Net sales from the next dollar</text>
+<text x="388" y="170" font-size="12.5" text-anchor="end" fill="#526079">corrected</text>
+<circle cx="325.7" cy="165.700" r="4.800" fill="#12907F"/>
+<text x="311.692" y="170" font-size="12.5" text-anchor="end" fill="#526079">regression</text>
+<circle cx="243.4" cy="165.700" r="4" fill="#F3F6F9" stroke="#8593A8" stroke-width="1.8"/>
+<text x="18" y="202.5" font-size="13" fill="#16213A">Search</text>
+<circle cx="343.0" cy="198" r="5" fill="#F3F6F9" stroke="#8593A8" stroke-width="2"/>
+<circle cx="180.1" cy="198" r="6" fill="#12907F"/>
+<text x="169.071" y="202.5" font-size="13" font-weight="600" text-anchor="end" fill="#16213A">$2.16</text>
+<text x="353" y="202.5" font-size="13" fill="#526079">$6.44</text>
+<text x="18" y="230.5" font-size="13" fill="#16213A">Shopping</text>
+<circle cx="246.6" cy="226" r="5" fill="#F3F6F9" stroke="#8593A8" stroke-width="2"/>
+<circle cx="192.6" cy="226" r="6" fill="#12907F"/>
+<text x="181.605" y="230.5" font-size="13" font-weight="600" text-anchor="end" fill="#16213A">$2.49</text>
+<text x="256.617" y="230.5" font-size="13" fill="#526079">$3.91</text>
+<text x="18" y="258.5" font-size="13" fill="#16213A">Meta</text>
+<circle cx="222.4" cy="254" r="5" fill="#F3F6F9" stroke="#8593A8" stroke-width="2"/>
+<circle cx="177.1" cy="254" r="6" fill="#12907F"/>
+<text x="166.114" y="258.5" font-size="13" font-weight="600" text-anchor="end" fill="#16213A">$2.08</text>
+<text x="232.427" y="258.5" font-size="13" fill="#526079">$3.27</text>
+<text x="193.057" y="285" font-size="12.5" text-anchor="middle" fill="#C4572E">$2.50 pays for itself at a 40% margin</text>
+</svg>

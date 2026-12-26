@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 406 340" width="406" height="340" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>How much stock is enough?</title>
+<desc>£123,000 saved a year by changing the ordering rule twice. 95% interval: £104,000 to £142,000. What an idea is worth in a year: Give bulk orders a delivery date +£85,800, Follow last year&#x27;s season +£37,200, Reserve stock for key customers −£27,700.</desc>
+<style>@media (prefers-reduced-motion: reduce) { .pulse { display: none } }</style>
+<rect x="0.5" y="0.5" width="405" height="339" rx="12" fill="#121A27" stroke="#253248" stroke-width="1"/>
+<path d="M108.3 198v14" stroke="#6C7E9C"/>
+<path d="M108.3 232v14" stroke="#6C7E9C"/>
+<path d="M108.3 266v14" stroke="#6C7E9C"/>
+<path d="M12 3 20.500 7.500v9L12 21l-8.500-4.500v-9z M3.500 7.500 12 12l8.500-4.500 M12 12v9" transform="translate(18 15) scale(0.7917)" fill="none" stroke="#6CC4EC" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="45" y="29.5" font-size="13.5" font-weight="600" fill="#6CC4EC">Stock and customers</text>
+<text x="18" y="60" font-size="18" font-weight="600" fill="#EAF0F8">How much stock is enough?</text>
+<text x="17" y="108" font-size="36" font-weight="600" fill="#EAF0F8">£123,000</text>
+<text x="180.94" y="92" font-size="13.5" fill="#A9B7CC">saved a year by changing</text>
+<text x="180.94" y="109" font-size="13.5" fill="#A9B7CC">the ordering rule twice</text>
+<text x="18" y="131" font-size="13" fill="#A9B7CC">95% interval: £104,000 to £142,000</text>
+<path d="M18 146.5H388" stroke="#253248"/>
+<rect x="18" y="301" width="35" height="23" rx="6" fill="#1A2536" stroke="#34445F" stroke-width="1"/>
+<text x="35.5" y="317" font-size="12.5" text-anchor="middle" fill="#A9B7CC">dbt</text>
+<rect x="59" y="301" width="61.75" height="23" rx="6" fill="#1A2536" stroke="#34445F" stroke-width="1"/>
+<text x="89.875" y="317" font-size="12.5" text-anchor="middle" fill="#A9B7CC">DuckDB</text>
+<rect x="126.75" y="301" width="54.875" height="23" rx="6" fill="#1A2536" stroke="#34445F" stroke-width="1"/>
+<text x="154.188" y="317" font-size="12.5" text-anchor="middle" fill="#A9B7CC">Python</text>
+<rect x="187.625" y="301" width="66.6875" height="23" rx="6" fill="#1A2536" stroke="#34445F" stroke-width="1"/>
+<text x="220.969" y="317" font-size="12.5" text-anchor="middle" fill="#A9B7CC">Power BI</text>
+<text x="375" y="317" font-size="13.5" font-weight="600" text-anchor="end" fill="#6CC4EC">Open</text>
+<path d="M380 312.500h7 M383.5 308.500l4 4-4 4" fill="none" stroke="#6CC4EC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="18" y="170" font-size="13" font-weight="600" fill="#EAF0F8">What an idea is worth in a year</text>
+<text x="18" y="194" font-size="13" fill="#EAF0F8">Give bulk orders a delivery date</text>
+<text x="388" y="194" font-size="13" font-weight="600" text-anchor="end" fill="#EAF0F8">+£85,800</text>
+<rect x="108.3" y="201" width="279.7" height="8" rx="2" fill="#45AEDD" stroke="none" stroke-width="1"/>
+<text x="18" y="228" font-size="13" fill="#EAF0F8">Follow last year&#x27;s season</text>
+<text x="388" y="228" font-size="13" font-weight="600" text-anchor="end" fill="#EAF0F8">+£37,200</text>
+<rect x="108.3" y="235" width="121.1" height="8" rx="2" fill="#45AEDD" stroke="none" stroke-width="1"/>
+<text x="18" y="262" font-size="13" fill="#EAF0F8">Reserve stock for key customers</text>
+<text x="388" y="262" font-size="13" font-weight="600" text-anchor="end" fill="#F0885A">−£27,700</text>
+<rect x="18" y="269" width="90.3" height="8" rx="2" fill="#F0885A" stroke="none" stroke-width="1"/>
+</svg>
