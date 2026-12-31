@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 406 340" width="406" height="340" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>Why did the holidays sell more?</title>
+<desc>Revenue per day rose 103% in the holiday peak: 53% of the rise came from conversion and 44% from traffic. Contacting 20% of active users reaches 89% of the next buyers with a model and 77% with a simple rule.</desc>
+<style>@media (prefers-reduced-motion: reduce) { .pulse { display: none } }</style>
+<rect x="0.5" y="0.5" width="405" height="339" rx="12" fill="#121A27" stroke="#253248" stroke-width="1"/>
+<path d="M4 4v16h16 M7.5 15.500l4-4.500 3 2.500 5-6.500" transform="translate(18 15) scale(0.7917)" fill="none" stroke="#82B6F5" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="45" y="29.5" font-size="13.5" font-weight="600" fill="#82B6F5">Online shop, GA4</text>
+<text x="18" y="60" font-size="18" font-weight="600" fill="#EAF0F8">Why did the holidays sell more?</text>
+<text x="17" y="108" font-size="36" font-weight="600" fill="#EAF0F8">+103%</text>
+<text x="158" y="92" font-size="13.5" fill="#A9B7CC">revenue per day, holiday</text>
+<text x="158" y="109" font-size="13.5" fill="#A9B7CC">peak against the weeks before</text>
+<text x="18" y="131" font-size="13" fill="#A9B7CC">53% of the rise came from conversion, 44% from traffic</text>
+<path d="M18 146.5H388" stroke="#253248"/>
+<rect x="18" y="301" width="66" height="23" rx="6" fill="#1A2536" stroke="#34445F" stroke-width="1"/>
+<text x="51.0" y="317" font-size="12.5" text-anchor="middle" fill="#A9B7CC">BigQuery</text>
+<rect x="90" y="301" width="55" height="23" rx="6" fill="#1A2536" stroke="#34445F" stroke-width="1"/>
+<text x="117.5" y="317" font-size="12.5" text-anchor="middle" fill="#A9B7CC">Python</text>
+<rect x="151" y="301" width="60" height="23" rx="6" fill="#1A2536" stroke="#34445F" stroke-width="1"/>
+<text x="181.0" y="317" font-size="12.5" text-anchor="middle" fill="#A9B7CC">FastAPI</text>
+<rect x="217" y="301" width="67" height="23" rx="6" fill="#1A2536" stroke="#34445F" stroke-width="1"/>
+<text x="250.5" y="317" font-size="12.5" text-anchor="middle" fill="#A9B7CC">Power BI</text>
+<text x="375" y="317" font-size="13.5" font-weight="600" text-anchor="end" fill="#82B6F5">Open</text>
+<path d="M380 312.500h7 M383.5 308.500l4 4-4 4" fill="none" stroke="#82B6F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="18" y="170" font-size="13" font-weight="600" fill="#EAF0F8">Next buyers reached with 20% of active users</text>
+<text x="18" y="194" font-size="13" fill="#EAF0F8">Purchase model</text>
+<text x="388" y="194" font-size="13" font-weight="600" text-anchor="end" fill="#EAF0F8">89%</text>
+<rect x="18" y="201" width="370" height="8" rx="2" fill="#253248"/>
+<rect x="18" y="201" width="329.3" height="8" rx="2" fill="#5B9DF0"/>
+<text x="18" y="236" font-size="13" fill="#EAF0F8">Simple rule, no model</text>
+<text x="388" y="236" font-size="13" font-weight="600" text-anchor="end" fill="#EAF0F8">77%</text>
+<rect x="18" y="243" width="370" height="8" rx="2" fill="#253248"/>
+<rect x="18" y="243" width="284.9" height="8" rx="2" fill="#A9B7CC"/>
+<text x="18" y="276" font-size="12.5" fill="#A9B7CC">Buyers of the next two weeks, January test weeks</text>
+</svg>
