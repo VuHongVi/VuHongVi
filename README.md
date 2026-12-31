@@ -40,7 +40,7 @@ GitHub Actions rebuilds projects 1 and 3 from the raw public file on every chang
 I love games, so I also practise on their data.
 
 - [**Flood-It**](https://github.com/VuHongVi/flood-it-game-analytics): why do new players leave? Only 21.5% come back the next day, and one level stops 45.7% of the new players who reach it.
-- [**Cookie Cats**](https://github.com/VuHongVi/cookie-cats-ab-test): should the first gate move from level 30 to level 40? No. An A/B test shows it would cost about 820 day-7 players per 100,000 installs (95% interval 312 to 1,328).
+- [**Cookie Cats**](https://github.com/VuHongVi/cookie-cats-ab-test): should the first gate move from level 30 to level 40? No. An A/B test shows it would cost about 820 day-7 players per 100,000 installs (95% interval 312 to 1,328). The group sizes differ by more than chance (p = 0.009), so check how players were assigned first.
 - [**Google Play market**](https://github.com/VuHongVi/google-play-market-analysis): where should a small studio build next? In 2018 data, racing, role playing and strategy combine high hit rates with open markets.
 
 ## Technical skills
