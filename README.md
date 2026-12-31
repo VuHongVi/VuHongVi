@@ -28,7 +28,7 @@ A new ordering rule saves a gift wholesaler £123,000 a year if every bulk custo
 
 <p><a href="https://github.com/VuHongVi/clv-driven-inventory"><picture><source media="(prefers-color-scheme: dark)" srcset="images/stock_dark.svg"><img src="images/stock_light.svg" width="406" align="top" alt="£123,000 saved a year if every bulk customer accepts a delivery date, £55,000 if half do. 95% interval for the first: £104,000 to £142,000."></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/VuHongVi/clv-driven-inventory"><img src="https://raw.githubusercontent.com/VuHongVi/clv-driven-inventory/main/docs/images/decision.png" width="406" align="top" alt="First page of the Power BI report on stock, for the case in which every bulk customer accepts"></a></p>
 
-GitHub Actions rebuilds projects 1 and 3 from the raw public file on every change, with almost 700 dbt tests and more than 140 Python tests. Project 2 is rerun from a saved copy of its tables.
+GitHub Actions rebuilds projects 1 and 3 from the raw public file on every change, with 363 dbt and 103 Python tests for project 1, and 333 dbt and 44 Python tests for project 3. Project 2 is rerun from a saved copy of its tables.
 
 ## More projects
 
